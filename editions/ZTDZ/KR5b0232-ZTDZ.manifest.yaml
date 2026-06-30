@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0232/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5b0232/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 靈寶五經提綱
+  date: '2015-08-29 00:14:34.629562'
+  source:
+    repository: kanripo
+    path: KR5b0232
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0232_000-ZTDZ.yaml, hash: 'sha256:041850b069f6e90290ea81800aae835b40ff0e61a19c510070a065db173ebcde'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0232_000-ZTDZ.markers.yaml, hash: 'sha256:81fdd5eb3a044badebbeb258f29eccd3009ff5157b79cc69bee2ec91e775f2e9'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0232_SJB_000-090858a
+    span:
+    - body
+    - 0
+    - 2821
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:be8f465bdbf93595f5945a647a0bcf9d2e974e550482a6f58d84f743f14135d8
